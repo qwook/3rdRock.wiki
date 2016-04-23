@@ -1,3 +1,4 @@
+```
 var nasaData = {
     events: {
         title: 'HUGE FIRE',
@@ -14,3 +15,4 @@ var nasaData = {
         }
     }
 }
+```
