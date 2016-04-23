@@ -4,3 +4,5 @@
 * Earth Events
 * Temperature?
 * Wind Speed?
+* Instagram Photos?
+* Reddit Live?
